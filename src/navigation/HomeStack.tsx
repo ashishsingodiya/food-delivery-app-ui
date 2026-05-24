@@ -9,7 +9,7 @@ const Stack = createNativeStackNavigator()
 
 const HomeStack = () => {
   return (
-    <Stack.Navigator>
+    <Stack.Navigator screenOptions={{ headerShown: false }}>
       <Stack.Screen
         name="Home"
         component={HomeScreen}
@@ -18,9 +18,6 @@ const HomeStack = () => {
       <Stack.Screen
         name="RestaurantDetail"
         component={RestaurantDetailScreen}
-        options={{
-          title: 'Restaurant Details',
-        }}
       />
 
       <Stack.Screen
